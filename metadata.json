@@ -1,0 +1,5 @@
+{
+  "name": "ElectroTech Portfolio",
+  "description": "A dynamic portfolio website for an electronics shop featuring a product catalog, cart system, and an AI-powered technical assistant using Gemini.",
+  "requestFramePermissions": []
+}
